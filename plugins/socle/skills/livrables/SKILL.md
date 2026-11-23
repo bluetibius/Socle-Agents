@@ -1,6 +1,6 @@
 ---
 name: livrables
-description: Les livrables qui passent d'un rôle à l'autre dans un chantier — fiche besoin, décision d'architecture (ADR), maquette d'écran, plan de migration, plan technique, plan de qualification, rapport d'incident — leurs gabarits, où les ranger et comment les citer. À charger pour produire ou consommer un livrable entre agents, ou pour briefer un agent spécialisé.
+description: Livrables entre rôles (fiche besoin, ADR, maquette, plan de migration, plan technique, plan de qualification, rapport d'incident) : gabarits, rangement, citation. À charger pour produire, consommer ou briefer un livrable.
 ---
 
 # Livrables de chantier

@@ -1,6 +1,6 @@
 ---
 name: mission-multi-agents
-description: Gabarit d'une mission confiée à plusieurs agents — lecture préalable, lanes et propriété des dépôts, séquence de livraison, revue indépendante par réfutation, tenue de l'audit et du backlog, forme du rapport final. À charger pour orchestrer des sous-agents ou des sessions parallèles, rédiger un prompt de mission, ou en exécuter une lane.
+description: Gabarit de mission multi-agents : lecture préalable, lanes, séquence de livraison, revue par réfutation, audit, rapport final. À charger pour orchestrer des sous-agents ou sessions parallèles, rédiger un prompt de mission ou exécuter une lane.
 ---
 
 # Mission multi-agents

@@ -1,6 +1,6 @@
 ---
 name: donnees-et-migrations
-description: Protéger les données réelles — bases de test isolées, commandes destructrices, migrations, simulation avant écriture, sauvegarde et restauration, clés de chiffrement, vérité des données affichées (absence ≠ zéro). À charger avant d'écrire une migration, de lancer une commande qui écrit, purge, importe ou restaure, de toucher une clé de chiffrement, ou d'afficher une donnée qui peut manquer.
+description: Protéger les données réelles : bases de test isolées, commandes destructrices, migrations, simulation, sauvegarde, clés de chiffrement, absence ≠ zéro. À charger avant une migration, une commande qui écrit/purge/importe/restaure, ou l'affichage d'une donnée pouvant manquer.
 ---
 
 # Données et migrations

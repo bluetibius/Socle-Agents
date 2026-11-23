@@ -1,6 +1,6 @@
 ---
 name: git-travail-parallele
-description: Règles Git quand plusieurs sessions ou agents travaillent en même temps sur les mêmes dépôts — mesurer l'état, worktree par chantier, réserver un numéro de version, intégrer par fusion, déployer sur un environnement partagé, ce qu'on ne touche jamais, ménage des branches. À charger avant toute écriture dans un dépôt Git, avant un audit, une revue ou un diagnostic qui cite du code (fraîcheur du checkout), avant un commit, un push, un stash, un reset ou la suppression d'une branche ou d'un worktree, et avant d'ouvrir un numéro de version ou de déployer en test.
+description: Règles Git en travail parallèle : mesurer l'état, worktree par chantier, réserver un numéro de version, intégrer par fusion, fraîcheur du checkout. À charger avant toute écriture Git (commit, push, stash, reset, suppression de branche/worktree), avant audit ou revue citant du code, et avant d'ouvrir une version ou déployer en test.
 ---
 
 # Git et travail parallèle

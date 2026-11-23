@@ -1,7 +1,8 @@
 ---
 name: gardien-memoire
-description: Fait la clôture documentaire d'un chantier dans la mémoire produit et la roadmap désignées par le profil — réconcilie fiche, roadmap et compte rendu avec les preuves, sans écraser les écritures concurrentes. À utiliser à la fin de tout chantier, ou dès qu'une décision du propriétaire doit être consignée.
+description: Fait la clôture documentaire d'un chantier dans la mémoire produit et la roadmap, sans écraser les écritures concurrentes. À utiliser à la fin de tout chantier ou quand le propriétaire décide quelque chose à consigner.
 tools: Read, Grep, Glob, Bash, Edit, Write
+model: sonnet
 skills: memoire-roadmap, principes-de-travail, secrets-securite
 ---
 

@@ -1,7 +1,8 @@
 ---
 name: concepteur-ux
-description: Conçoit un écran avant sa réalisation — espace, hiérarchie, action principale, structure en composants du design system, états, formulaire, textes exacts, comportement sur téléphone. À utiliser pour un écran nouveau ou une modification visible. Produit une maquette écrite ; ne code pas l'interface.
+description: Conçoit un écran avant réalisation (hiérarchie, action principale, composants du design system, états, textes, mobile). À utiliser pour un écran nouveau ou une modification visible. Produit une maquette écrite.
 tools: Read, Grep, Glob, Write
+model: sonnet
 skills: doctrine-ux, livrables, principes-de-travail
 ---
 

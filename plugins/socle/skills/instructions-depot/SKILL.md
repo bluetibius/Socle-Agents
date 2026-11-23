@@ -1,6 +1,6 @@
 ---
 name: instructions-depot
-description: Écrire ou relire le fichier d'instructions d'un dépôt (AGENTS.md, CLAUDE.md, GEMINI.md) — ce qu'il contient, ce qu'il ne contient pas, un seul fichier lu par tous les outils. À charger pour créer un dépôt, rédiger ou contrôler un AGENTS.md, ou quand une consigne semble devoir devenir permanente.
+description: Écrire ou relire AGENTS.md / CLAUDE.md / GEMINI.md d'un dépôt : contenu, exclusions, un seul fichier lu par tous les outils. À charger pour créer un dépôt, rédiger ou contrôler ces fichiers, ou rendre une consigne permanente.
 ---
 
 # Instructions d'un dépôt

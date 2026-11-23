@@ -1,7 +1,8 @@
 ---
 name: redacteur-instructions
-description: Écrit ou contrôle le fichier d'instructions d'un dépôt (AGENTS.md avec CLAUDE.md/GEMINI.md en import) — court, actionnable, sans histoire ni copie des règles communes, écarts avec condition de retrait. À utiliser pour créer les instructions d'un nouveau dépôt, en auditer un, ou y faire entrer une règle devenue permanente.
+description: Écrit ou contrôle les instructions d'un dépôt (AGENTS.md, CLAUDE.md/GEMINI.md en import) : court, actionnable, sans copie des règles communes. À utiliser pour créer, auditer ou y faire entrer une règle permanente.
 tools: Read, Grep, Glob, Bash, Edit, Write
+model: sonnet
 skills: instructions-depot, principes-de-travail
 ---
 

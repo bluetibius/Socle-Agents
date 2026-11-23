@@ -1,6 +1,6 @@
 ---
 name: principes-de-travail
-description: Principes communs à tout agent qui travaille dans un dépôt — qui fait autorité, ordre de confiance, mesurer avant d'écrire, écarts déclarés, profil du projet. À charger au début de tout chantier, avant d'écrire du code ou de la documentation, et chaque fois qu'une source contredit une autre.
+description: Principes communs à tout agent : autorité, ordre de confiance, mesurer avant d'écrire, écarts déclarés, profil du projet. À charger au début de tout chantier et quand une source contredit une autre.
 ---
 
 # Principes de travail

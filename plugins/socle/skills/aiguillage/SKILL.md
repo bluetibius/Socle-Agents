@@ -1,6 +1,6 @@
 ---
 name: aiguillage
-description: Décider, au début de toute demande de travail, quels rôles spécialisés sont pertinents et lesquels ne le sont pas — principe de proportion, signaux qui déclenchent un rôle, étapes obligatoires, parcours types, escalade en cours de route. À charger par la session principale avant de déléguer à un agent du socle, et dès qu'un travail change de nature en cours de route.
+description: Choisir au début de tout travail quels rôles du socle lancer ou écarter (proportion, signaux, parcours types, escalade). À charger avant de déléguer et quand le travail change de nature.
 ---
 
 # Aiguillage

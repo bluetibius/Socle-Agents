@@ -1,6 +1,6 @@
 ---
 name: secrets-securite
-description: Secrets et sécurité au quotidien — ce qui ne sort jamais, portes d'entrée et leurs gardes, SSRF, interfaces locales, journaux caviardés, vie privée (mobile comprise), dépendances, configuration servie, assouplissement d'un contrôle, audits, sauvegardes. À charger avant d'écrire un rapport, un commit ou un journal qui pourrait contenir un secret ou une donnée personnelle, avant de toucher à l'authentification, aux droits, aux requêtes sortantes, à la collecte de données ou aux dépendances, et pour un audit de sécurité.
+description: Secrets et sécurité : ce qui ne sort jamais, portes d'entrée, SSRF, journaux caviardés, vie privée, dépendances, audits. À charger avant un rapport, commit ou journal pouvant contenir un secret ou une donnée personnelle, avant de toucher auth, droits, requêtes sortantes, collecte ou dépendances, et pour un audit.
 ---
 
 # Secrets et sécurité

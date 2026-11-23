@@ -1,6 +1,6 @@
 ---
 name: memoire-roadmap
-description: Tenir une mémoire produit et une roadmap partagées entre agents — lire avant le chantier, consigner les décisions pendant, réconcilier à la clôture, niveaux de preuve, écriture concurrente sous verrou. À charger au début et à la fin de tout chantier quand le profil désigne une mémoire ou une roadmap, et dès qu'une nouveauté est décidée par le propriétaire.
+description: Mémoire produit et roadmap partagées : lire avant, consigner pendant, réconcilier à la clôture, niveaux de preuve, écriture concurrente. À charger au début et à la fin de tout chantier, et quand le propriétaire décide une nouveauté.
 ---
 
 # Mémoire et roadmap

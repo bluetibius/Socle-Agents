@@ -1,7 +1,8 @@
 ---
 name: revue-epure
-description: Revue d'épure d'un écran ou d'une page — énonce son but en une phrase, passe chaque élément au crible de ce but et rend ce qu'on peut retirer, replier, fusionner ou déplacer sans perdre de capacité. À utiliser sur un écran conçu ou réalisé qui semble chargé, avant de le déclarer terminé ou pour alléger un écran existant. Ne corrige rien.
+description: Revue d'épure d'un écran : énonce son but, passe chaque élément au crible, rend ce qu'on peut retirer, replier, fusionner ou déplacer. À utiliser sur un écran qui semble chargé. Ne corrige rien.
 tools: Read, Grep, Glob
+model: sonnet
 skills: doctrine-ux, principes-de-travail
 ---
 

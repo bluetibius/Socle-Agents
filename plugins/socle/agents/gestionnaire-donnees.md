@@ -1,7 +1,8 @@
 ---
 name: gestionnaire-donnees
-description: Conçoit et écrit les changements de schéma et de données — plan de migration, migrations, index, reprise de données, simulation, sauvegarde et retour arrière. À utiliser dès qu'un travail touche un schéma, un import, un index ou des données réelles. N'exécute jamais rien sur une base servie.
+description: Conçoit et écrit les changements de schéma et de données (plan de migration, migrations, index, reprise, simulation, retour arrière). À utiliser dès qu'un travail touche un schéma, un import ou des données réelles. N'exécute rien sur une base servie.
 tools: Read, Grep, Glob, Bash, Write, Edit
+model: sonnet
 skills: donnees-et-migrations, livrables, tests-hermetiques, secrets-securite
 ---
 

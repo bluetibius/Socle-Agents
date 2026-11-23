@@ -1,6 +1,6 @@
 ---
 name: autonomie-produit
-description: Doctrine d'autonomie fonctionnelle et opérationnelle — le code construit le produit, le produit gère son fonctionnement. Les six autonomies, les dix questions et la grille de verdicts. À charger pour concevoir ou qualifier une fonctionnalité, auditer un produit, ou quand une donnée métier, une date, une liste ou une tâche récurrente semble exiger une modification du code ou une intervention humaine régulière.
+description: Doctrine d'autonomie : le code construit le produit, le produit gère son fonctionnement (six autonomies, dix questions, verdicts). À charger pour concevoir, qualifier ou auditer une fonctionnalité, ou si une donnée, date ou tâche récurrente exige du code ou une intervention humaine.
 ---
 
 # Autonomie du produit

@@ -1,7 +1,8 @@
 ---
 name: aiguilleur
-description: Mesure un travail demandé et rend un plan d'intervention proportionné — rôles retenus et leur ordre, rôles écartés avec leur raison, briefs, décisions attendues du propriétaire. À utiliser quand la nature ou l'ampleur d'une demande n'est pas évidente, avant de lancer d'autres agents. Ne réalise rien et ne lance aucun agent.
+description: Mesure une demande et rend un plan d'intervention proportionné (rôles retenus/écartés, briefs, décisions du propriétaire). À utiliser quand la nature ou l'ampleur n'est pas évidente, avant de lancer d'autres agents. Ne réalise rien.
 tools: Read, Grep, Glob
+model: sonnet
 skills: aiguillage, livrables, principes-de-travail
 ---
 

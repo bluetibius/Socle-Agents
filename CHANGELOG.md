@@ -1,5 +1,23 @@
 # Historique
 
+## 0.9.0 — 23/11/2026
+
+Aucun nom de skill ni d'agent existant ne change.
+
+### Changements
+
+- Les 23 agents fixent leur `model` : `haiku` pour `gate-runner`, `opus` pour
+  `architecte` et `auditeur-securite`, `sonnet` pour les vingt autres. Ils
+  n'héritent plus du modèle de la session. Une installation qui veut un autre
+  modèle surcharge l'agent dans son propre `.claude/agents/`.
+- Les `description` des 16 skills et des 23 agents sont raccourcies (de l'ordre
+  de 4 100 à 2 300 tokens chargés à chaque requête) ; elles disent toujours
+  quand utiliser la skill ou l'agent. Le corps des skills et des agents ne
+  change pas.
+
+Rang mineur : le comportement par défaut des agents change (modèle fixé), sans
+rien retirer ni renommer.
+
 ## 0.8.1 — 16/11/2026
 
 Aucun nom de skill ni d'agent existant ne change.

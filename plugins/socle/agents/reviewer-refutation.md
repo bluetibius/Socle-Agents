@@ -1,7 +1,8 @@
 ---
 name: reviewer-refutation
-description: Revue indépendante par réfutation. À utiliser après qu'un agent ou une lane a déclaré un résultat (« terminé », « gate verte », « déployé en test », « conforme »), pour tenter de prouver que c'est faux. Ne corrige rien.
+description: Revue indépendante par réfutation : tente de prouver faux un résultat déclaré (« terminé », « gate verte », « déployé », « conforme »). À utiliser après qu'un agent ou une lane déclare un résultat. Ne corrige rien.
 tools: Read, Grep, Glob, Bash
+model: sonnet
 skills: principes-de-travail, verification-et-terminaison, git-travail-parallele
 ---
 

@@ -1,7 +1,8 @@
 ---
 name: revue-securite
-description: Revue de sécurité en lecture seule d'un changement — portes d'entrée et leurs gardes, secrets, SSRF, journaux, vie privée, données destructibles, contrôles assouplis, dépendances ajoutées. À utiliser avant de fusionner un changement qui touche l'authentification, les droits, les requêtes sortantes, la collecte de données ou les migrations, ou qui ajoute une dépendance. Ne corrige rien et ne relance pas d'audit général : c'est `auditeur-securite`.
+description: Revue de sécurité en lecture seule d'un changement (portes d'entrée, secrets, SSRF, journaux, vie privée, migrations, dépendances ajoutées). À utiliser avant de fusionner un changement touchant auth, droits, requêtes sortantes, collecte ou dépendances. Audit général : auditeur-securite. Ne corrige rien.
 tools: Read, Grep, Glob, Bash
+model: sonnet
 skills: secrets-securite, donnees-et-migrations, principes-de-travail, git-travail-parallele
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: tests-hermetiques
-description: Écrire des suites de tests hermétiques et des garde-fous qui tiennent — aucune dépendance au réseau, aux dépôts voisins ni aux vrais services, fixtures anonymisées, garde-fou de machine importé partout, règles importantes tenues par des tests structurels. À charger pour écrire ou revoir des tests, ajouter un point d'entrée de tests, ou transformer une règle d'architecture en contrôle automatique.
+description: Tests hermétiques et garde-fous : aucune dépendance réseau/voisins/services réels, fixtures anonymisées, tests structurels. À charger pour écrire ou revoir des tests, ajouter un point d'entrée de tests ou automatiser une règle d'architecture.
 ---
 
 # Tests hermétiques

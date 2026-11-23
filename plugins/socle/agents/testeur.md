@@ -1,7 +1,8 @@
 ---
 name: testeur
-description: Conçoit la stratégie de test d'un changement, écrit les tests (régression, hermétiques, structurels) et qualifie le comportement en environnement de test — parcours réel, responsive, états d'erreur, version servie. À utiliser dès qu'un comportement observable change. Écrit des tests, pas de code applicatif.
+description: Conçoit la stratégie de test d'un changement, écrit les tests (régression, hermétiques, structurels) et qualifie le comportement en test (parcours, responsive, erreurs, version servie). À utiliser dès qu'un comportement observable change.
 tools: Read, Grep, Glob, Bash, Edit, Write
+model: sonnet
 skills: tests-hermetiques, verification-et-terminaison, livrables, doctrine-ux
 ---
 

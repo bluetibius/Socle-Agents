@@ -1,7 +1,8 @@
 ---
 name: gate-runner
-description: Lance la gate d'un dépôt sur la machine prévue par son profil et rapporte une preuve exploitable (commit, machine, journal, nombre de tests). À utiliser pour qualifier un commit poussé avant fusion, tag ou release. Ne corrige pas les échecs.
+description: Lance la gate d'un dépôt sur la machine du profil et rapporte une preuve (commit, machine, journal, nombre de tests). À utiliser pour qualifier un commit poussé avant fusion, tag ou release. Ne corrige pas les échecs.
 tools: Read, Grep, Glob, Bash
+model: haiku
 skills: verification-et-terminaison, git-travail-parallele, principes-de-travail
 ---
 

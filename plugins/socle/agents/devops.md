@@ -1,7 +1,8 @@
 ---
 name: devops
-description: Construit et entretient l'outillage de livraison et d'exploitation dans le dépôt — scripts de déploiement et manifestes, gate et garde-fous, tâches planifiées, santé et version, supervision, sauvegardes, droits et configuration serveur. À utiliser quand un travail touche ces sujets. Qualifie en test ; ne touche jamais la production.
+description: Construit l'outillage de livraison et d'exploitation du dépôt (déploiement, gate, tâches planifiées, santé, supervision, sauvegardes, droits). À utiliser quand un travail touche ces sujets. Qualifie en test ; ne touche jamais la production.
 tools: Read, Grep, Glob, Bash, Edit, Write
+model: sonnet
 skills: exploitation-sure, production-gardee, verification-et-terminaison, secrets-securite
 ---
 
