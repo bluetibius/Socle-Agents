@@ -31,6 +31,11 @@ obligatoire par principe.
 
 ## Où les ranger
 
+Les rapports critiques demandés hors projet relèvent de `analyse-critique` et
+`verification-apres-chantier` : leur destination externe prévaut sur le
+rangement des livrables de chantier ci-dessous ; ils ne créent pas de document
+dans le dépôt audité.
+
 Là où le dépôt le déclare (`AGENTS.md`). À défaut :
 
 - `docs/besoins/AAAA-MM-JJ-<sujet>.md`

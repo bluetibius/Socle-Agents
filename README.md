@@ -41,6 +41,22 @@ déclare comme écart, avec sa condition de retrait.
 | `doctrine-ux` | principes, espaces, navigation, états, formulaires, anti-patterns |
 | `aiguillage` | quels rôles lancer ou écarter selon le travail ; proportion, escalade |
 | `livrables` | fiche besoin, ADR, maquette, plans, qualification, incident : gabarits et passation |
+| `analyse-critique` | rapport critique multi-axes en PDF, sans modifier le projet audité |
+| `verification-apres-chantier` | bilan avant/après en PDF, résolution prouvée des constats et régressions |
+
+### Rapports à la demande
+
+Dans un projet, demander par exemple :
+
+```
+/socle:analyse-critique Analyse ce projet : sécurité, logique, qualité, utilisation et UX/UI. Livre le PDF hors du projet, sans rien y écrire.
+/socle:verification-apres-chantier Vérifie le chantier à partir du rapport initial fourni. Livre le bilan avant/après en PDF hors du projet, sans rien y écrire.
+```
+
+Le premier rapport donne des identifiants et critères de fermeture ; le second
+les reprend avec des preuves actuelles. La destination propre à l'installation
+se donne dans la demande ou le profil. Une demande de rapport ne lance pas de
+correctifs et ne vaut pas autorisation de déploiement.
 
 ### Agents (`plugins/socle/agents/`)
 

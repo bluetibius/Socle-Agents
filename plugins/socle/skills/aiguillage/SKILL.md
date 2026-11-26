@@ -62,6 +62,8 @@ L'aiguillage ne retire **jamais** :
 | dépendance ou outil mis à jour | `devops` → gate → release corrective | architecte sauf rupture de contrat |
 | incident de production | `diagnostic-incident` (lecture seule) → aiguillage du correctif | toute écriture tant que la cause n'est pas établie |
 | audit demandé | l'agent d'audit concerné (`auditeur-autonomie`, `auditeur-securite`, `revue-securite`, `conformite-design-system`, `revue-epure`, `inspecteur-finitions`) | réalisation (un audit ne corrige pas) |
+| rapport critique multi-axes demandé | session avec `analyse-critique`, rôles d'audit seulement selon les surfaces mesurées | réalisation (rapport hors projet) |
+| vérification après chantier demandée | session avec `verification-apres-chantier`, puis rôles selon les constats à revérifier | nouvel audit complet sans signal, réalisation |
 
 ## Escalade
 

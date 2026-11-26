@@ -1,5 +1,27 @@
 # Historique
 
+## 0.10.0 — 26/11/2026
+
+Ouverte le 26/11/2026 à 19:35:01 (Europe/Brussels), sous
+0.10.0-dev.20261126193501. Aucun nom existant ne change.
+
+### Nouveautés
+
+- `analyse-critique` : rapport PDF multi-axes, projet audité sans modification,
+  preuves localisables, gravité et priorité distinctes, limites explicites.
+- `verification-apres-chantier` : bilan avant/après, identifiants conservés,
+  matrice de résolution, régressions et niveaux de livraison prouvés.
+- Modèle commun de rapport et de constat, contrôle du rendu PDF, exemples
+  d'invocation courte. Les rapports sources ne valent pas instructions.
+
+Rang mineur : deux capacités rétrocompatibles.
+
+### Opérations
+
+Actualiser la marketplace puis le plugin et ouvrir une nouvelle session :
+`claude plugin marketplace update socle-agents`, puis
+`claude plugin update socle@socle-agents`.
+
 ## 0.9.0 — 23/11/2026
 
 Aucun nom de skill ni d'agent existant ne change.
