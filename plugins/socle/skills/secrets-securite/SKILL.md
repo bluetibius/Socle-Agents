@@ -13,6 +13,11 @@ un dépôt, une URL, un journal, un rapport, une sortie, un message de commit.
 - On **compte**, on **masque**, on **hache** au lieu de citer.
 - `.env.example` (ou équivalent) garde ses secrets vides.
 - Les tests négatifs utilisent des valeurs artificielles.
+- Une clé de service (API tierce, stockage, courrier, carte) ne figure jamais
+  dans du code ou une ressource servie au navigateur ou à une application
+  installée : elle vit côté serveur, et le client appelle le serveur. Si un
+  tiers impose une clé côté client, elle est restreinte (origine, quota,
+  périmètre) chez le tiers et jugée publique.
 - Aucune copie de données de production sur un poste de développement.
 
 ## Surfaces
@@ -42,12 +47,47 @@ route en porte une :
   second facteur ; la lecture et les chemins machine n'en dépendent pas.
 - Accès décidé à deux niveaux quand le produit le prévoit : droit délivré par
   le service d'identité **et** autorisation locale.
+- Le rôle se vérifie **côté serveur, sur chaque route** qu'il protège : écran,
+  lecture JSON, écriture, export, tâche. Masquer un lien ou un bouton n'est
+  pas une garde. Le test structurel qui liste les routes d'administration
+  vérifie qu'un compte ordinaire y reçoit un refus, y compris sur la route
+  qu'aucun lien n'atteint.
 - Un client public (application installée, intégration tierce) n'a pas de
   secret : un `client_secret` dans son dépôt est un défaut bloquant.
 - Une redirection OAuth est exacte et déclarée par environnement ; jamais une
   adresse de test déclarée en production.
 - Un service ne lit pas les tables d'un autre : il passe par son contrat
   (OIDC, API, événements).
+
+### Connexion par mot de passe
+
+Une porte qui vérifie un mot de passe limite les échecs, et la limite se mesure
+sur **deux compteurs indépendants** :
+
+- **par identifiant seul**, sur une fenêtre longue (de l'ordre de quinze
+  minutes ou plus) : il voit l'essai de mille mots de passe sur un compte, d'où
+  qu'ils viennent ;
+- **par adresse seule** : il voit l'essai d'un mot de passe sur mille comptes.
+
+Un compteur sur le **couple** identifiant + adresse n'est pas l'un des deux : il
+repart à zéro à chaque changement d'adresse, et une rotation d'adresses suffit
+à essayer des mots de passe sans fin sur un même compte. Il peut s'ajouter aux
+deux autres, jamais les remplacer.
+
+- La clé d'un compteur ne contient pas l'identifiant en clair (haché) : le
+  stockage du compteur est souvent un cache partagé.
+- Un succès remet à zéro le compteur de l'identifiant, pas celui de l'adresse.
+- Si le stockage du compteur est indisponible, la porte ne s'ouvre pas sans
+  garde : refuser, ou se replier sur un compteur que le client ne peut pas
+  vider. Un compteur gardé dans la session du client (qu'il jette en supprimant
+  son cookie) n'est pas un repli.
+- La réponse est la même pour un compte inconnu, un mot de passe faux et un
+  compte désactivé ; le temps de réponse aussi (vérifier un hash factice quand
+  le compte n'existe pas).
+- Le même plafond s'applique au second facteur et à tout code à usage unique
+  saisi par l'utilisateur.
+- Un test vérifie, pour chaque porte de ce type, que les deux compteurs existent
+  et qu'un changement d'adresse ne libère pas le compteur de l'identifiant.
 
 ## Requêtes sortantes et interfaces locales
 

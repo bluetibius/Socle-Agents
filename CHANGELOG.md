@@ -1,5 +1,37 @@
 # Historique
 
+## 0.14.0 — 05/12/2026
+
+Développée à partir du 18/11/2026 sous 0.9.0-dev.20261118181843, renumérotée
+0.14.0 le 05/12/2026 après intégration de la 0.13.0. Aucun nom de skill ni
+d'agent existant ne change.
+
+### Nouveautés
+
+- `secrets-securite` (« Portes d'entrée ») : sous-section « Connexion par mot de
+  passe ». Deux compteurs indépendants, par identifiant seul sur une fenêtre
+  longue et par adresse seule ; un compteur sur le couple identifiant + adresse
+  ne remplace ni l'un ni l'autre (une rotation d'adresses le vide). Clé
+  hachée, pas de porte ouverte si le stockage du compteur tombe (un compteur en
+  session n'est pas un repli), réponse et durée identiques pour compte inconnu,
+  mot de passe faux et compte désactivé, même plafond pour le second facteur,
+  test structurel des deux compteurs.
+- `secrets-securite` (« Portes d'entrée ») : le rôle se vérifie côté serveur sur
+  chaque route qu'il protège, un lien masqué n'est pas une garde, et un test
+  structurel vérifie le refus d'un compte ordinaire sur chaque route
+  d'administration.
+- `secrets-securite` (« Ce qui ne sort jamais ») : une clé de service ne figure
+  jamais dans le code ou les ressources servis à un client ; une clé imposée
+  côté client par un tiers est restreinte chez lui et jugée publique.
+
+Rang mineur : nouvelles règles rétrocompatibles.
+
+### Opérations
+
+Actualiser la marketplace puis le plugin et ouvrir une nouvelle session :
+`claude plugin marketplace update socle-agents`, puis
+`claude plugin update socle@socle-agents`.
+
 ## 0.13.0 — 05/12/2026
 
 Ouverte le 28/11/2026 à 18:10:53 (Europe/Brussels) sous
