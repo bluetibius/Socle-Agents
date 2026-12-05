@@ -1,6 +1,6 @@
 ---
 name: principes-de-travail
-description: Principes communs à tout agent : autorité, ordre de confiance, mesurer avant d'écrire, écarts déclarés, profil du projet. À charger au début de tout chantier et quand une source contredit une autre.
+description: "Principes communs à tout agent : autorité, ordre de confiance, mesurer avant d'écrire, écarts déclarés, profil du projet. À charger au début de tout chantier et quand une source contredit une autre."
 ---
 
 # Principes de travail

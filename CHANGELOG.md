@@ -1,5 +1,31 @@
 # Historique
 
+## 0.13.0 — 05/12/2026
+
+Ouverte le 28/11/2026 à 18:10:53 (Europe/Brussels) sous
+0.11.0-dev.20261128181053, renumérotée 0.13.0 le 05/12/2026 : le numéro
+0.11.0 n'a pas été publié (voir 0.12.0). Aucun nom existant ne change.
+
+### Nouveautés
+
+- Les 19 skills du socle sont installables dans Codex et Gemini CLI depuis
+  un emplacement partagé. Le [guide de portabilité](PORTABILITE.md) décrit
+  aussi leur import dans ChatGPT et leur réutilisation dans les Gems.
+- Les descriptions des skills et rôles sont des chaînes YAML explicites,
+  contrôlées par `bin/verifier.sh`. Le socle fournit un import Gemini CLI de
+  ses instructions de dépôt (`GEMINI.md`).
+- Les rôles se réutilisent avec un brief explicite et les permissions de
+  l'outil hôte. `aiguillage` et `mission-multi-agents` ne supposent plus les
+  limites de délégation d'un outil particulier.
+
+Rang mineur : capacités rétrocompatibles.
+
+### Opérations
+
+Actualiser la marketplace puis le plugin et ouvrir une nouvelle session :
+`claude plugin marketplace update socle-agents`, puis
+`claude plugin update socle@socle-agents`.
+
 ## 0.12.0 — 05/12/2026
 
 Ouverte le 05/12/2026 à 09:27:41 (Europe/Brussels), sous

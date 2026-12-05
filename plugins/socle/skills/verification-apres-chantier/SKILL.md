@@ -1,6 +1,6 @@
 ---
 name: verification-apres-chantier
-description: Vérifier l'état réel après un chantier ou des corrections et produire un PDF avant/après fondé sur les preuves actuelles. À utiliser avec un rapport initial, un plan ou des critères de réception ; ne réalise pas les correctifs.
+description: "Vérifier l'état réel après un chantier ou des corrections et produire un PDF avant/après fondé sur les preuves actuelles. À utiliser avec un rapport initial, un plan ou des critères de réception ; ne réalise pas les correctifs."
 ---
 
 # Vérification après chantier

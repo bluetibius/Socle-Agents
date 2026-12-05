@@ -1,6 +1,6 @@
 ---
 name: diagnostic-incident
-description: Diagnostique un incident en lecture seule (symptômes, chronologie, cause, impact, correctif proposé non appliqué, prévention). À utiliser quand quelque chose dysfonctionne en test ou en production. N'écrit rien sur les environnements.
+description: "Diagnostique un incident en lecture seule (symptômes, chronologie, cause, impact, correctif proposé non appliqué, prévention). À utiliser quand quelque chose dysfonctionne en test ou en production. N'écrit rien sur les environnements."
 tools: Read, Grep, Glob, Bash, Write
 model: sonnet
 skills: exploitation-sure, donnees-et-migrations, secrets-securite, livrables, principes-de-travail, git-travail-parallele

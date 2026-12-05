@@ -1,22 +1,22 @@
 ---
 name: aiguillage
-description: Choisir au début de tout travail quels rôles du socle lancer ou écarter (proportion, signaux, parcours types, escalade). À charger avant de déléguer et quand le travail change de nature.
+description: "Choisir au début de tout travail quels rôles du socle lancer ou écarter (proportion, signaux, parcours types, escalade). À charger avant de déléguer et quand le travail change de nature."
 ---
 
 # Aiguillage
 
-La session principale est l'orchestrateur : elle seule lance des agents (un
-sous-agent ne peut pas en lancer d'autres). Cette skill lui dit **qui lancer, et
-qui ne pas lancer**. Pour un cas ambigu, l'agent `aiguilleur` mesure le terrain
-et rend un plan ; la session l'exécute.
+La session principale orchestre et garde la responsabilité de la délégation,
+quelles que soient les capacités de l'outil. Cette skill l'aide à choisir les
+rôles utiles. Pour un cas ambigu, l'agent `aiguilleur` mesure le terrain et rend
+un plan que la session exécute.
 
 ## Proportion
 
 - On part **du plus léger** : la session seule. Un rôle n'est ajouté que sur un
   **signal mesuré** dans le travail (fichiers, contrats, schéma, interface),
   jamais par principe ni parce qu'il existe.
-- Chaque agent démarre sans contexte et coûte : un rôle qui n'apporte pas de
-  livrable propre n'est pas lancé.
+- Chaque délégation coûte et exige un brief suffisant. Réserver la délégation
+  aux rôles qui produisent un livrable propre.
 - Un rôle écarté est **nommé, avec sa raison**, dans le plan annoncé.
 
 ## Signaux → rôles

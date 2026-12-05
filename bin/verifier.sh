@@ -12,11 +12,16 @@ champ() { # champ <fichier> <nom> : valeur d'un champ du frontmatter
   awk -v k="$2" 'NR==1 && $0!="---"{exit} NR>1 && $0=="---"{exit} NR>1 && index($0,k": ")==1{sub(k": ",""); print; exit}' "$1"
 }
 
+description_valide() { # Les descriptions utilisent des chaînes JSON, compatibles avec YAML.
+  python3 -I -c 'import json, sys; value = json.loads(sys.argv[1]); sys.exit(not isinstance(value, str) or not value.strip())' \
+    "$(champ "$1" description)" 2>/dev/null
+}
+
 # 1. Skills : frontmatter avec name == dossier, et une description.
 for f in plugins/*/skills/*/SKILL.md; do
   d=$(basename "$(dirname "$f")")
   [ "$(champ "$f" name)" = "$d" ] || ko "$f : name différent du dossier ($d)"
-  [ -n "$(champ "$f" description)" ] || ko "$f : description absente"
+  description_valide "$f" || ko "$f : description attendue comme chaîne YAML entre guillemets doubles"
 done
 ok "skills : $(ls plugins/*/skills/*/SKILL.md | wc -l | tr -d ' ') contrôlées"
 
@@ -24,13 +29,14 @@ ok "skills : $(ls plugins/*/skills/*/SKILL.md | wc -l | tr -d ' ') contrôlées"
 for f in plugins/*/agents/*.md; do
   n=$(basename "$f" .md)
   [ "$(champ "$f" name)" = "$n" ] || ko "$f : name différent du fichier"
-  [ -n "$(champ "$f" description)" ] || ko "$f : description absente"
+  description_valide "$f" || ko "$f : description attendue comme chaîne YAML entre guillemets doubles"
   plugin=$(echo "$f" | cut -d/ -f2)
   for s in $(champ "$f" skills | tr ',' ' '); do
     [ -f "plugins/$plugin/skills/$s/SKILL.md" ] || ko "$f : skill inconnue « $s »"
   done
 done
 ok "agents : $(ls plugins/*/agents/*.md | wc -l | tr -d ' ') contrôlés"
+
 
 # 2b. Agents de lecture : pas d'Edit ; un shell n'est permis qu'avec la règle
 #     « Shell en lecture seule » de principes-de-travail citée dans le corps.
@@ -44,7 +50,7 @@ done
 ok "agents de lecture"
 
 # 3. Liens relatifs des fichiers Markdown du socle.
-for f in $(find plugins -name '*.md'); do
+for f in README.md PORTABILITE.md $(find plugins -name '*.md'); do
   for cible in $(grep -oE '\]\([^)#:]+\)' "$f" | sed 's/^](//; s/)$//'); do
     [ -e "$(dirname "$f")/$cible" ] || ko "$f : lien cassé vers $cible"
   done
@@ -63,6 +69,7 @@ ok "manifestes et version $version"
 
 # 5. Instructions : CLAUDE.md n'est que l'import de AGENTS.md.
 [ "$(tr -d '[:space:]' < CLAUDE.md)" = "@AGENTS.md" ] || ko "CLAUDE.md n'est pas le seul import @AGENTS.md"
+[ "$(tr -d '[:space:]' < GEMINI.md)" = "@AGENTS.md" ] || ko "GEMINI.md n'est pas le seul import @AGENTS.md"
 
 # 6. Généricité. Le socle ne nomme aucune installation : ni chemin personnel,
 #    ni adresse IP privée, ni domaine réel. Les termes propres à une

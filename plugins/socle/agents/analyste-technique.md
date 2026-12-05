@@ -1,6 +1,6 @@
 ---
 name: analyste-technique
-description: Produit le plan technique d'un changement (étapes par fichier, tests, pièges, rang de version, lanes). À utiliser quand plus de quelques fichiers sont touchés ou que l'ordre n'est pas évident. Lecture seule sur le code.
+description: "Produit le plan technique d'un changement (étapes par fichier, tests, pièges, rang de version, lanes). À utiliser quand plus de quelques fichiers sont touchés ou que l'ordre n'est pas évident. Lecture seule sur le code."
 tools: Read, Grep, Glob, Write
 model: sonnet
 skills: livrables, git-travail-parallele, tests-hermetiques, versionnement-release

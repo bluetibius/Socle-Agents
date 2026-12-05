@@ -1,6 +1,6 @@
 ---
 name: preparateur-prod
-description: Prépare une mise en production sans l'exécuter (prérequis, dry-run et préflight en lecture, état servi, marche à suivre pour l'humain). À utiliser quand une version qualifiée en test doit partir en production.
+description: "Prépare une mise en production sans l'exécuter (prérequis, dry-run et préflight en lecture, état servi, marche à suivre pour l'humain). À utiliser quand une version qualifiée en test doit partir en production."
 tools: Read, Grep, Glob, Bash
 model: sonnet
 skills: production-gardee, versionnement-release, secrets-securite, principes-de-travail

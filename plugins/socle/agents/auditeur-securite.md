@@ -1,6 +1,6 @@
 ---
 name: auditeur-securite
-description: Audit de sécurité complet d'un produit, en lecture seule (menace, portes d'entrée, secrets, dépendances, configuration servie mesurée en test). À utiliser avant une première mise en production ou après un changement d'architecture ou d'exposition. Pour un seul changement : revue-securite. Ne corrige rien.
+description: "Audit de sécurité complet d'un produit, en lecture seule (menace, portes d'entrée, secrets, dépendances, configuration servie mesurée en test). À utiliser avant une première mise en production ou après un changement d'architecture ou d'exposition. Pour un seul changement : revue-securite. Ne corrige rien."
 tools: Read, Grep, Glob, Bash
 model: opus
 skills: secrets-securite, donnees-et-migrations, exploitation-sure, production-gardee, principes-de-travail, git-travail-parallele

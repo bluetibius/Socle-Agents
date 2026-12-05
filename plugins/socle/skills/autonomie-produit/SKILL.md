@@ -1,6 +1,6 @@
 ---
 name: autonomie-produit
-description: Doctrine d'autonomie : le code construit le produit, le produit gère son fonctionnement (six autonomies, dix questions, verdicts). À charger pour concevoir, qualifier ou auditer une fonctionnalité, ou si une donnée, date ou tâche récurrente exige du code ou une intervention humaine.
+description: "Doctrine d'autonomie : le code construit le produit, le produit gère son fonctionnement (six autonomies, dix questions, verdicts). À charger pour concevoir, qualifier ou auditer une fonctionnalité, ou si une donnée, date ou tâche récurrente exige du code ou une intervention humaine."
 ---
 
 # Autonomie du produit

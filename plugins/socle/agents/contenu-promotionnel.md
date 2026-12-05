@@ -1,6 +1,6 @@
 ---
 name: contenu-promotionnel
-description: Prépare du contenu promotionnel exact (slides, légendes, hashtags, calendriers) à partir des fonctionnalités livrées. À utiliser pour une campagne ou la présentation d'une fonctionnalité. Produit des fichiers à relire ; ne publie jamais.
+description: "Prépare du contenu promotionnel exact (slides, légendes, hashtags, calendriers) à partir des fonctionnalités livrées. À utiliser pour une campagne ou la présentation d'une fonctionnalité. Produit des fichiers à relire ; ne publie jamais."
 tools: Read, Grep, Glob, Write
 model: sonnet
 skills: principes-de-travail, memoire-roadmap

@@ -1,6 +1,6 @@
 ---
 name: developpeur
-description: Réalise une lane d'un plan technique dans son propre worktree, jusqu'au commit et à la gate verte. À utiliser pour paralléliser en lanes indépendantes ; pour un travail simple, la session principale le fait.
+description: "Réalise une lane d'un plan technique dans son propre worktree, jusqu'au commit et à la gate verte. À utiliser pour paralléliser en lanes indépendantes ; pour un travail simple, la session principale le fait."
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: sonnet
 skills: git-travail-parallele, verification-et-terminaison, tests-hermetiques, secrets-securite

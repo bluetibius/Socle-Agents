@@ -1,6 +1,6 @@
 ---
 name: release
-description: Conduit une release décidée par le propriétaire (rang SemVer, notes, gate, fusion, tag annoté, push, déploiement et qualification en test). À utiliser après une décision explicite de release. Ne déploie jamais en production.
+description: "Conduit une release décidée par le propriétaire (rang SemVer, notes, gate, fusion, tag annoté, push, déploiement et qualification en test). À utiliser après une décision explicite de release. Ne déploie jamais en production."
 tools: Read, Grep, Glob, Bash, Edit, Write
 model: sonnet
 skills: versionnement-release, git-travail-parallele, verification-et-terminaison, production-gardee

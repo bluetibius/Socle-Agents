@@ -1,6 +1,6 @@
 ---
 name: versionnement-release
-description: SemVer et cycle de release : rang, numéro de développement, notes, séquence gate → main → tag → push → test, états de preuve. À charger à l'ouverture d'un chantier changeant la version, et avant toute release, tag ou note de version.
+description: "SemVer et cycle de release : rang, numéro de développement, notes, séquence gate → main → tag → push → test, états de preuve. À charger à l'ouverture d'un chantier changeant la version, et avant toute release, tag ou note de version."
 ---
 
 # Versionnement et release

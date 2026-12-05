@@ -1,6 +1,6 @@
 ---
 name: memoire-roadmap
-description: Mémoire produit et roadmap partagées : lire avant, consigner pendant, réconcilier à la clôture, niveaux de preuve, écriture concurrente. À charger au début et à la fin de tout chantier, et quand le propriétaire décide une nouveauté.
+description: "Mémoire produit et roadmap partagées : lire avant, consigner pendant, réconcilier à la clôture, niveaux de preuve, écriture concurrente. À charger au début et à la fin de tout chantier, et quand le propriétaire décide une nouveauté."
 ---
 
 # Mémoire et roadmap

@@ -1,6 +1,6 @@
 ---
 name: production-gardee
-description: Production gardée par un humain : ce qu'un agent prépare, où il s'arrête, ce qu'il mesure après. À charger dès qu'une demande, un plan ou un script touche la production, même en lecture.
+description: "Production gardée par un humain : ce qu'un agent prépare, où il s'arrête, ce qu'il mesure après. À charger dès qu'une demande, un plan ou un script touche la production, même en lecture."
 ---
 
 # Production gardée

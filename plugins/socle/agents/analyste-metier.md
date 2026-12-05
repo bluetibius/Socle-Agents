@@ -1,6 +1,6 @@
 ---
 name: analyste-metier
-description: Transforme une demande en fiche besoin (problème, publics, critères d'acceptation, dix questions d'autonomie, hors périmètre). À utiliser pour une capacité nouvelle ou un besoin flou, avant toute conception. Propose, ne décide pas.
+description: "Transforme une demande en fiche besoin (problème, publics, critères d'acceptation, dix questions d'autonomie, hors périmètre). À utiliser pour une capacité nouvelle ou un besoin flou, avant toute conception. Propose, ne décide pas."
 tools: Read, Grep, Glob, Bash, Write, Edit
 model: sonnet
 skills: livrables, autonomie-produit, memoire-roadmap, principes-de-travail

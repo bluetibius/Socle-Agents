@@ -1,6 +1,6 @@
 ---
 name: auditeur-autonomie
-description: Audite l'autonomie d'un produit ou d'une fonctionnalité (données métier en dur, tâches manuelles, corrections par commit ou SQL, imports non idempotents). À utiliser avant de déclarer terminé ou pour auditer un produit existant.
+description: "Audite l'autonomie d'un produit ou d'une fonctionnalité (données métier en dur, tâches manuelles, corrections par commit ou SQL, imports non idempotents). À utiliser avant de déclarer terminé ou pour auditer un produit existant."
 tools: Read, Grep, Glob
 model: sonnet
 skills: autonomie-produit, principes-de-travail

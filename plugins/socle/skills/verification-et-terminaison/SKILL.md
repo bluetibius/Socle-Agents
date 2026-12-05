@@ -1,6 +1,6 @@
 ---
 name: verification-et-terminaison
-description: Ce que « terminé » veut dire et comment le prouver : gate, machine d'exécution, preuves, vérification d'interface. À charger avant de déclarer un travail terminé, de lancer des tests ou une gate, ou d'écrire un rapport de fin.
+description: "Ce que « terminé » veut dire et comment le prouver : gate, machine d'exécution, preuves, vérification d'interface. À charger avant de déclarer un travail terminé, de lancer des tests ou une gate, ou d'écrire un rapport de fin."
 ---
 
 # Vérifier, terminer

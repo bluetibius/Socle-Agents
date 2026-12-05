@@ -1,6 +1,6 @@
 ---
 name: inspecteur-finitions
-description: Inspecte les finitions d'une interface livrée ou prête (info doublée, langues mêlées, typographie, images hétérogènes, textes coupés, contenu factice, thème). À utiliser avant de déclarer terminé un travail visible ou sur un écran « amateur ». Ne corrige rien.
+description: "Inspecte les finitions d'une interface livrée ou prête (info doublée, langues mêlées, typographie, images hétérogènes, textes coupés, contenu factice, thème). À utiliser avant de déclarer terminé un travail visible ou sur un écran « amateur ». Ne corrige rien."
 tools: Read, Grep, Glob
 model: sonnet
 skills: doctrine-ux, principes-de-travail

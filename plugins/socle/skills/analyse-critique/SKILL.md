@@ -1,6 +1,6 @@
 ---
 name: analyse-critique
-description: Produire un rapport critique multi-axes d'un projet en PDF, sans modifier le projet audité. À utiliser pour un état des lieux sécurité, logique, qualité, usages et UX/UI ; pour un bilan après corrections, utiliser verification-apres-chantier.
+description: "Produire un rapport critique multi-axes d'un projet en PDF, sans modifier le projet audité. À utiliser pour un état des lieux sécurité, logique, qualité, usages et UX/UI ; pour un bilan après corrections, utiliser verification-apres-chantier."
 ---
 
 # Analyse critique d'un projet

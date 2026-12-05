@@ -1,6 +1,6 @@
 ---
 name: mission-multi-agents
-description: Gabarit de mission multi-agents : lecture préalable, lanes, séquence de livraison, revue par réfutation, audit, rapport final. À charger pour orchestrer des sous-agents ou sessions parallèles, rédiger un prompt de mission ou exécuter une lane.
+description: "Gabarit de mission multi-agents : lecture préalable, lanes, séquence de livraison, revue par réfutation, audit, rapport final. À charger pour orchestrer des sous-agents ou sessions parallèles, rédiger un prompt de mission ou exécuter une lane."
 ---
 
 # Mission multi-agents
@@ -34,9 +34,9 @@ Les livrables qui passent d'une phase à l'autre suivent la skill `livrables`.
 
 L'orchestrateur **et chaque** sous-agent lisent : ce gabarit, les règles
 communes (`principes-de-travail` et le profil), l'`AGENTS.md` de chaque dépôt
-touché. Un sous-agent ne voit pas le prompt de mission : l'orchestrateur lui
-transmet le delta qui le concerne et lui renvoie ce gabarit plutôt que d'en
-recopier le contenu.
+touché. L'orchestrateur transmet à chaque sous-agent la part de la mission
+qui le concerne et le renvoie à ce gabarit. Le brief doit suffire quel que
+soit le contexte hérité.
 
 ## 2. Mesure
 

@@ -1,6 +1,6 @@
 ---
 name: livrables
-description: Livrables entre rôles (fiche besoin, ADR, maquette, plan de migration, plan technique, plan de qualification, rapport d'incident) : gabarits, rangement, citation. À charger pour produire, consommer ou briefer un livrable.
+description: "Livrables entre rôles (fiche besoin, ADR, maquette, plan de migration, plan technique, plan de qualification, rapport d'incident) : gabarits, rangement, citation. À charger pour produire, consommer ou briefer un livrable."
 ---
 
 # Livrables de chantier

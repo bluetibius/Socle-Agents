@@ -47,7 +47,7 @@ déclare comme écart, avec sa condition de retrait.
 
 ### Rapports à la demande
 
-Dans un projet, demander par exemple :
+Dans Claude Code, demander par exemple :
 
 ```
 /socle:analyse-critique Analyse ce projet : sécurité, logique, qualité, utilisation et UX/UI. Livre le PDF hors du projet, sans rien y écrire.
@@ -65,9 +65,9 @@ La session principale orchestre ; la skill `aiguillage` (ou l'agent
 `aiguilleur`) dit quels rôles sont utiles pour un travail donné. Un bug
 localisé n'a pas besoin d'architecte.
 
-Une colonne « non » est garantie par la liste d'outils, sauf pour les agents qui
-gardent un shell pour mesurer : leur lecture seule repose sur la règle « Shell en
-lecture seule » de `principes-de-travail`.
+Dans Claude Code, la liste d’outils limite les rôles marqués « non ». Ceux qui
+gardent un shell pour mesurer suivent aussi la règle « Shell en lecture seule »
+de `principes-de-travail`.
 
 | Phase | Agent | Livrable ou rôle | Écrit ? |
 |---|---|---|---|
@@ -106,9 +106,10 @@ Claude Code, depuis un clone local ou un remote Git :
 
 Les skills deviennent `socle:<skill>` et les agents sont proposés à la
 délégation. La traduction anglaise complète, aux mêmes règles, vit dans le dépôt
-Socle Agents EN (marketplace `socle-agents-en`, plugin `socle-en`) : n'installer
-qu'une langue. Pour un autre outil, pointer ses instructions vers les fichiers
-`SKILL.md` (format ouvert), par exemple depuis l'`AGENTS.md` d'un dépôt.
+Socle Agents EN (marketplace `socle-agents-en`, plugin `socle-en`). Installer
+une seule langue.
+
+Pour Codex, ChatGPT et Gemini, voir le [guide de portabilité](PORTABILITE.md).
 
 ## Relier à une installation
 

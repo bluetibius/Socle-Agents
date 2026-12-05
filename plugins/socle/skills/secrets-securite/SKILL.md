@@ -1,6 +1,6 @@
 ---
 name: secrets-securite
-description: Secrets et sécurité : ce qui ne sort jamais, portes d'entrée, SSRF, journaux caviardés, vie privée, dépendances, audits. À charger avant un rapport, commit ou journal pouvant contenir un secret ou une donnée personnelle, avant de toucher auth, droits, requêtes sortantes, collecte ou dépendances, et pour un audit.
+description: "Secrets et sécurité : ce qui ne sort jamais, portes d'entrée, SSRF, journaux caviardés, vie privée, dépendances, audits. À charger avant un rapport, commit ou journal pouvant contenir un secret ou une donnée personnelle, avant de toucher auth, droits, requêtes sortantes, collecte ou dépendances, et pour un audit."
 ---
 
 # Secrets et sécurité

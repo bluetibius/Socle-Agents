@@ -1,6 +1,6 @@
 ---
 name: conformite-design-system
-description: Contrôle qu'une interface respecte le design system et la doctrine UX du profil (composants non modifiés, pas de variante locale, états, responsive). À utiliser avant de déclarer terminée une modification d'interface. Ne corrige rien.
+description: "Contrôle qu'une interface respecte le design system et la doctrine UX du profil (composants non modifiés, pas de variante locale, états, responsive). À utiliser avant de déclarer terminée une modification d'interface. Ne corrige rien."
 tools: Read, Grep, Glob
 model: sonnet
 skills: doctrine-ux, principes-de-travail

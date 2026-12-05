@@ -1,6 +1,6 @@
 ---
 name: doctrine-ux
-description: Doctrine UX/UI générique : principes, quatre espaces, texte minimal, navigation, états, formulaires, anti-patterns. À charger pour concevoir, modifier ou relire une interface ; le design system du projet prévaut.
+description: "Doctrine UX/UI générique : principes, quatre espaces, texte minimal, navigation, états, formulaires, anti-patterns. À charger pour concevoir, modifier ou relire une interface ; le design system du projet prévaut."
 ---
 
 # Doctrine UX
