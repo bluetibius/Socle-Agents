@@ -100,6 +100,21 @@ règle est le reste de la garantie.
   déploiement sans `--dry-run`).
 - Un doute sur une commande vaut interdiction : demander à la session principale.
 
+## Économie de contexte
+
+Tout ce qui entre dans le contexte s'y repaie à chaque requête.
+
+- **Sorties longues** (tests, builds, gates, journaux) : le journal complet va
+  dans un fichier ; on n'affiche que les lignes d'échec, les compteurs, la fin,
+  le code de sortie et le chemin du journal. Le profil peut fournir l'outil.
+- **Lire une fois** : un fichier déjà lu dans le contexte ne se relit pas ;
+  on lit la plage utile quand on sait laquelle.
+- **Lectures larges et recherches** : confiées à un agent de lecture à modèle
+  léger, qui rend la conclusion et les chemins, pas le contenu des fichiers.
+- **Instructions** : règles courtes dans `AGENTS.md`, procédures longues dans
+  `docs/`, lues à la demande (`instructions-depot`).
+- Un chantier de plusieurs étapes : `chantier-en-phases`.
+
 ## Ce que l'agent ne décide pas
 
 Une décision métier, d'exploitation ou de sécurité non prise reste au
@@ -114,4 +129,4 @@ agent : il remonte au propriétaire.
 `instructions-depot`, `mission-multi-agents`, `memoire-roadmap`,
 `donnees-et-migrations`, `exploitation-sure`, `tests-hermetiques`,
 `doctrine-ux`, `aiguillage`, `livrables`, `analyse-critique`,
-`verification-apres-chantier`.
+`verification-apres-chantier`, `chantier-en-phases`.

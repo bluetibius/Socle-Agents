@@ -34,6 +34,7 @@ et rend un plan ; la session l'exécute.
 | déploiement, gate, tâche planifiée, supervision, sauvegarde, configuration serveur | `devops` |
 | plus de quelques fichiers, ou ordre d'implémentation non évident | `analyste-technique` |
 | comportement observable modifié | `testeur` (au minimum : un test de régression) |
+| chantier de plusieurs étapes à mener de bout en bout | `chantier-en-phases` (une phase ou une étape par agent) |
 | lanes parallèles d'une mission | `developpeur`, une instance par lane |
 | fonctionnalité nouvelle ou donnée qui évolue | `auditeur-autonomie` avant « terminé » |
 | résultat déclaré par un autre agent ou une lane | `reviewer-refutation` |

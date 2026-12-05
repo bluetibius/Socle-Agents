@@ -1,5 +1,32 @@
 # Historique
 
+## 0.12.0 — 05/12/2026
+
+Ouverte le 05/12/2026 à 09:27:41 (Europe/Brussels), sous
+0.12.0-dev.20261205092741. Aucun nom existant ne change.
+
+### Nouveautés
+
+- `chantier-en-phases` : un chantier de plusieurs étapes en phases à contexte
+  frais (analyse, spécification, étapes), reliées par `analyse.md` et
+  `spec.md`. Mode pas à pas, ou autonome : une salve de questions, puis un
+  sous-agent par phase et par étape, rendus bornés, cas d'arrêt nommés,
+  reprise depuis la spec. Modèle de brief d'étape.
+- `aiguillage` et `mission-multi-agents` renvoient vers elle.
+- `principes-de-travail` : section « Économie de contexte » (sorties longues
+  réduites, journal complet en fichier, lire une fois, lectures larges
+  déléguées à un modèle léger, instructions courtes).
+
+Rang mineur : une capacité rétrocompatible. Le numéro 0.11.0, réservé par un
+chantier encore ouvert, n'est pas publié : ce chantier prendra un numéro
+suivant.
+
+### Opérations
+
+Actualiser la marketplace puis le plugin et ouvrir une nouvelle session :
+`claude plugin marketplace update socle-agents`, puis
+`claude plugin update socle@socle-agents`.
+
 ## 0.10.0 — 26/11/2026
 
 Ouverte le 26/11/2026 à 19:35:01 (Europe/Brussels), sous

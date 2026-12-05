@@ -34,6 +34,7 @@ déclare comme écart, avec sa condition de retrait.
 | `autonomie-produit` | le produit gère son fonctionnement ; dix questions |
 | `instructions-depot` | écrire un `AGENTS.md` |
 | `mission-multi-agents` | lanes, revue par réfutation, rapport final |
+| `chantier-en-phases` | chantier de plusieurs étapes à contexte frais, pas à pas ou autonome après une salve de questions |
 | `memoire-roadmap` | mémoire produit partagée, clôture documentaire |
 | `donnees-et-migrations` | bases de test, migrations, simulation, restauration, absence ≠ zéro |
 | `exploitation-sure` | une tâche une horloge, verrous, gestes réels, mesure après déploiement |

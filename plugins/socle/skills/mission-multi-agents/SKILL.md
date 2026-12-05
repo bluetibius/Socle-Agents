@@ -9,6 +9,9 @@ Un prompt de mission dit « Applique le gabarit de mission » et ne porte que le
 **delta** : objectifs, baseline attendue, lanes, interdits propres, priorités
 de repli. Modèle : [modele-prompt-mission.md](modele-prompt-mission.md).
 
+Un seul chantier dont les étapes s'enchaînent relève de `chantier-en-phases` ;
+ce gabarit vaut pour ses lanes parallèles et son rapport final.
+
 ## 0. Aiguiller d'abord
 
 Avant de composer les lanes, la session applique `aiguillage` : quels rôles
