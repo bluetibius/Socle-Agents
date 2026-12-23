@@ -36,6 +36,8 @@ un plan que la session exécute.
 | comportement observable modifié | `testeur` (au minimum : un test de régression) |
 | chantier de plusieurs étapes à mener de bout en bout | `chantier-en-phases` (une phase ou une étape par agent) |
 | lanes parallèles d'une mission | `developpeur`, une instance par lane |
+| étape à réaliser ou qualifier en regardant l'écran | `developpeur-ecran` |
+| lecture ou recherche large avant de décider | `eclaireur` |
 | fonctionnalité nouvelle ou donnée qui évolue | `auditeur-autonomie` avant « terminé » |
 | résultat déclaré par un autre agent ou une lane | `reviewer-refutation` |
 | incident en cours | `diagnostic-incident`, puis nouvel aiguillage pour le correctif |

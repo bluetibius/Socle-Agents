@@ -42,6 +42,13 @@ l'étape doit pouvoir la réaliser.
 Les deux modes produisent les mêmes fichiers ; on peut passer de l'un à
 l'autre à toute étape.
 
+## De la discussion au chantier
+
+Quand une discussion (besoin, architecture) débouche sur plusieurs étapes à
+réaliser, la session ne les enchaîne pas dans la même conversation : elle écrit
+les fichiers de passage et propose de reprendre dans une session neuve, au
+modèle standard, avec cette skill.
+
 ## Mode autonome
 
 0. **Ouverture** (session) : `aiguillage` pour les rôles ; fraîcheur du
@@ -49,7 +56,7 @@ l'autre à toute étape.
    `versionnement-release`) ; mémoire et roadmap lues si le profil en désigne
    (`memoire-roadmap`).
 1. **Analyse** : un sous-agent (`analyste-metier` pour un besoin, sinon un
-   agent de lecture à modèle léger) écrit `analyse.md` et ne rend que la liste
+   agent à modèle léger) écrit `analyse.md` et ne rend que la liste
    des questions ouvertes.
 2. **Questions, en une seule salve** : la session pose au propriétaire
    **toutes** les questions décisives d'un coup (portée, contrat, données,
@@ -58,8 +65,9 @@ l'autre à toute étape.
    réponses valent feu vert pour la suite, sauf réserve du propriétaire.
 3. **Spécification** : un sous-agent (`analyste-technique`, précédé des rôles
    de conception que l'aiguillage retient) écrit `spec.md`.
-4. **Étapes** : une étape = un sous-agent neuf (`developpeur` ou le rôle que
-   l'étape demande), briefé avec [modele-brief-etape.md](modele-brief-etape.md).
+4. **Étapes** : une étape = un sous-agent neuf (`developpeur`,
+   `developpeur-ecran` si la preuve demande de voir l'interface, ou le rôle que
+   l'étape demande ; pas d'agent généraliste quand un rôle convient), briefé avec [modele-brief-etape.md](modele-brief-etape.md).
    Les étapes s'enchaînent dans le worktree du chantier, dans l'ordre de la
    spec. Des étapes que la spec déclare indépendantes peuvent devenir des
    lanes parallèles (`mission-multi-agents`).

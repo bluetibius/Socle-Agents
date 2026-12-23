@@ -1,5 +1,20 @@
 # Historique
 
+## 0.15.0 — 23/12/2026
+
+### Nouveautés
+
+- Agent `developpeur-ecran` : réalise ou qualifie une étape visible en la
+  contrôlant dans le navigateur, ce que `developpeur` et `testeur` ne peuvent
+  pas faire avec leur liste d'outils.
+- Agent `eclaireur` : recherche et lecture en lecture seule, sur modèle léger.
+- `aiguillage` : signaux pour ces deux rôles.
+- `chantier-en-phases` : une discussion qui devient un chantier repart dans une
+  session neuve au modèle standard ; pas d'agent généraliste quand un rôle
+  convient.
+
+Rang mineur : ajouts rétrocompatibles.
+
 ## 0.14.0 — 05/12/2026
 
 Développée à partir du 18/11/2026 sous 0.9.0-dev.20261118181843, renumérotée

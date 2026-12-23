@@ -71,6 +71,7 @@ de `principes-de-travail`.
 
 | Phase | Agent | Livrable ou rôle | Écrit ? |
 |---|---|---|---|
+| Transverse | `eclaireur` | cherche et lit, réponse courte | non |
 | Aiguillage | `aiguilleur` | plan d'intervention : rôles retenus et écartés | non |
 | Besoin | `analyste-metier` | fiche besoin, critères, dix questions | documentation |
 | Conception | `architecte` | décision d'architecture (ADR) | documentation |
@@ -79,6 +80,7 @@ de `principes-de-travail`.
 | Plan | `analyste-technique` | plan technique, lanes | documentation |
 | Plan / réalisation | `testeur` | plan de qualification, tests | tests |
 | Réalisation | `developpeur` | une lane jusqu'à la gate | code |
+| Réalisation | `developpeur-ecran` | une étape visible, contrôlée dans le navigateur | code |
 | Réalisation | `devops` | outillage de livraison et d'exploitation | outillage |
 | Vérification | `gate-runner` | gate et preuve | non |
 | Vérification | `revue-securite` | revue ciblée d'un changement | non |
